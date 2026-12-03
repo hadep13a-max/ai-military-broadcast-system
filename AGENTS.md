@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## OMIR-AI architecture
+- Keep the dashboard in `src/components/omir-ai/` and browser-local inference in `src/lib/offline-ai.ts`; load the model only after an explicit user action so broadcast text never enters a server or remote AI request.
